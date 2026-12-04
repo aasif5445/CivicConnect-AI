@@ -8,7 +8,7 @@
 ## 📌 Executive Summary
 **CivicConnect AI** is a full-stack, AI-augmented citizen portal engineered to bridge the accessibility gap between Indian citizens and hundreds of Central and State Government welfare schemes (e.g., PM-KISAN, Ayushman Bharat, PMAY-U, Mudra Loan). 
 
-By integrating a normalized **MySQL Relational Database (DA1 & DA2)** with a **ChromaDB Vector Database (DA3)** running Retrieval-Augmented Generation (RAG), the system allows citizens to describe their demographic situation in plain natural language (e.g., *"I'm a farmer from Tamil Nadu earning ₹2 lakh annually"*), instantly retrieving verified scheme benefits alongside exact citations from official gazette notifications and policy PDFs.
+By integrating a normalized **MySQL Relational Database ** with a **ChromaDB Vector Database ** running Retrieval-Augmented Generation (RAG), the system allows citizens to describe their demographic situation in plain natural language (e.g., *"I'm a farmer from Tamil Nadu earning ₹2 lakh annually"*), instantly retrieving verified scheme benefits alongside exact citations from official gazette notifications and policy PDFs.
 
 ---
 
