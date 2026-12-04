@@ -1,5 +1,5 @@
 # CivicConnect AI: AI-Powered Citizen Assistance Platform
-### 3rd Semester Database Management Systems (DBMS) Mini Project (30 Marks)
+
 
 > **Tagline:** Empowering Citizens through Grounded AI & Semantic Discovery of Government Welfare Schemes.
 
